@@ -1,13 +1,13 @@
 # Stephen Saber
 
-**Stephen Saber** is an American amateur visual astronomer, author, and musician based in the Quad Cities region of Illinois. He is known in the amateur astronomy community for authoring visual star-hopping guides, developing memorized search sequences for the Messier Marathon (M-Cubed), identifying asterisms such as Ally's Braid, and serving as the namesake for the lunar phase phenomenon Saber's beads.
+**Stephen Saber** is an American amateur visual astronomer, author, and musician from Rock Island, Illinois. He is known in the amateur astronomy community for authoring visual star-hopping guides, developing memorized search sequences for the Messier Marathon (M-Cubed), identifying asterisms such as Ally's Braid, and serving as the namesake for the lunar phase phenomenon Saber's beads.
 
 ## Quick Facts
 
 | Attribute | Details |
 | :--- | :--- |
 | **Known For** | *Starhoppers Guide to the Herschel 400*, *Messier Marathon from Memory*, Saber's Beads, Ally's Braid, *Concordiem Borealis* deep-sky objects compilation |
-| **Field** | Amateur visual astronomy, deep-sky and double-star observing, lunar observation, public outreach |
+| **Field** | Amateur visual astronomy, deep-sky and double-star observing, planetary, solar, lunar observation, public outreach |
 | **Affiliations** | Astronomical League (Master Observer), Quad Cities Popular Astronomy Club |
 | **Notable Works** | *Starhoppers Guide to the Herschel 400*, *Saber Does the Stars* |
 
@@ -28,8 +28,8 @@ Saber is an accredited Astronomical League Master Observer and a longtime member
 
 ## References & External Citations
 
-* Saber Does the Stars — Official Observing Archive
-* Astro-Tom — *The Starhoppers Guide to the Herschel 400*
-* Cloudy Nights — *Binocular Universe: Ally's Braid*
-* Houston Astronomical Society — *GuideStar: Ally's Braid*
-* Starwind — *Capturing Saber's Beads*
+* [Saber Does the Stars — Official Observing Archive](https://saberdoesthestars.wordpress.com/)
+* [Astro-Tom — *The Starhoppers Guide to the Herschel 400*](http://www.astro-tom.com/herschel_400/herschel_400.htm)
+* [Cloudy Nights — *Binocular Universe: Ally's Braid*](https://www.cloudynights.com/articles/column/binocular-universe/binocular-universe-connect-the-dots-r2851/)
+* [Houston Astronomical Society — *GuideStar: Ally's Braid*](https://www.astronomyhouston.org/newsletters/guidestar/asterisms-%E2%80%93-ally%E2%80%99s-braid)
+* [Starwind — *Capturing Saber's Beads*](http://starwindnet.blogspot.com/2012/04/by-jason-prochaska-in-may-of-2006.html)
