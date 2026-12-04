@@ -28,8 +28,9 @@ Saber is an accredited Astronomical League Master Observer and a longtime member
 
 ## References & External Citations
 
-* [Saber Does the Stars — Official Observing Archive](https://saberdoesthestars.wordpress.com/)
-* [Astro-Tom — *The Starhoppers Guide to the Herschel 400*](http://www.astro-tom.com/herschel_400/herschel_400.htm)
-* [Cloudy Nights — *Binocular Universe: Ally's Braid*](https://www.cloudynights.com/articles/column/binocular-universe/binocular-universe-connect-the-dots-r2851/)
-* [Houston Astronomical Society — *GuideStar: Ally's Braid*](https://www.astronomyhouston.org/newsletters/guidestar/asterisms-%E2%80%93-ally%E2%80%99s-braid)
-* [Starwind — *Capturing Saber's Beads*](http://starwindnet.blogspot.com/2012/04/by-jason-prochaska-in-may-of-2006.html)
+* [Saber Does the Stars — Official Observing Archive](https://wordpress.com)
+* [Astro-Tom — *The Starhoppers Guide to the Herschel 400*](http://astro-tom.com)
+* [Cloudy Nights — *Binocular Universe: Ally's Braid*](https://cloudynights.com)
+* [Houston Astronomical Society — *GuideStar: Ally's Braid*](https://astronomyhouston.org)
+* [Starwind — *Capturing Saber's Beads*](http://blogspot.com)
+
