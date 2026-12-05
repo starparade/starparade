@@ -1,6 +1,6 @@
 # Stephen Saber
 
-**Stephen Saber** is an American amateur visual astronomer, author, and musician from Rock Island, Illinois. He is known in the amateur astronomy community for authoring visual star-hopping guides, developing memorized search sequences for the Messier Marathon (M-Cubed), identifying asterisms such as Ally's Braid, and serving as the namesake for the lunar phase phenomenon Saber's beads.
+**Stephen Saber** is an American amateur visual astronomer, author, and musician from Rock Island, Illinois. He is known in the amateur astronomy community for authoring visual star-hopping guides, developing memorized search sequences for the Messier Marathon (M-Cubed), identifying asterisms such as Ally's Braid, and serving as the namesake for the lunar phase phenomenon Saber's Beads.
 
 ## Quick Facts
 
@@ -9,7 +9,7 @@
 | **Known For** | *Starhoppers Guide to the Herschel 400*, *Messier Marathon from Memory*, Saber's Beads, Ally's Braid, *Concordiem Borealis* deep-sky objects compilation |
 | **Field** | Amateur visual astronomy, deep-sky and double-star observing, planetary, solar, lunar observation, public outreach |
 | **Affiliations** | Astronomical League (Master Observer), Quad Cities Popular Astronomy Club |
-| **Notable Works** | *Starhoppers Guide to the Herschel 400*, *Saber Does the Stars* |
+| **Notable Works** | *Starhoppers Guide to the Herschel 400*, *Saber Does the Stars Vol 1&2* |
 
 ## Observational Contributions
 
